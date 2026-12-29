@@ -21,8 +21,9 @@ html, body {
 }
 
 .page {
-  width: 210mm;
-  height: 297mm;
+  zoom: 0.91;
+  width: calc(210mm / 0.91);
+  height: calc(297mm / 0.91);
   padding: 10mm 20mm 7mm;
   background: #F5EFE2;
   overflow: hidden;
@@ -220,13 +221,6 @@ section:first-of-type { margin-top: 0; }
   color: #4a3f30;
   white-space: nowrap;
 }
-.plans .price {
-  font-family: "Noto Sans TC", sans-serif;
-  font-size: 8.5pt;
-  font-weight: 400;
-  color: #1f160c;
-  margin-left: 3mm;
-}
 .plans .via-line {
   font-family: "Noto Sans TC", sans-serif;
   font-size: 8pt;
@@ -379,7 +373,7 @@ section:first-of-type { margin-top: 0; }
       <li><span class="step-title">徒手工作</span>透過徒手引導呼吸，喚醒身體。</li>
       <li><span class="step-title">總結</span>整理今天的觀察，帶回家的練習。</li>
     </ol>
-    <p class="note">全程約 90 – 120 分鐘</p>
+    <p class="note">初次體驗 75 分鐘，建議預留 90 分鐘</p>
   </section>
 
   <!-- 與其他工作的不同 -->
@@ -396,17 +390,17 @@ section:first-of-type { margin-top: 0; }
     <div class="row">
       <span class="num">I</span>
       <span class="title">初次深度體驗</span>
-      <span class="meta">90 分鐘<span class="price">　·　NT$ 3,500</span></span>
+      <span class="meta">75 分鐘<span class="via-line">　·　費用洽 LINE</span></span>
     </div>
     <div class="row">
       <span class="num">II</span>
       <span class="title">單次深度工作</span>
-      <span class="meta">90 分鐘<span class="via-line">　·　費用洽 LINE</span></span>
+      <span class="meta">150 分鐘<span class="via-line">　·　費用洽 LINE</span></span>
     </div>
     <div class="row">
       <span class="num">III</span>
       <span class="title">完整歷程</span>
-      <span class="meta">90 分鐘 × 6 堂<span class="via-line">　·　費用洽 LINE</span></span>
+      <span class="meta">75 分鐘 × 6 堂<span class="via-line">　·　費用洽 LINE</span></span>
     </div>
   </section>
 
@@ -449,7 +443,6 @@ section:first-of-type { margin-top: 0; }
     </div>
     <div class="contact">
       ARXI.TW<br>
-      IG @ARXI.SYSTEM<br>
       <span class="qr-label">LINE 加好友 →</span>
     </div>
   </div>

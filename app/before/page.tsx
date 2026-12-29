@@ -30,8 +30,8 @@ const qa: { q: string; a: string }[] = [
 然後是徒手調整的時間。
 調整完後會有一個簡單的總結與回家功課。
 
-初次體驗約 2 小時，多一點時間帶你認識身體的狀況。
-後續每次約 1.5 小時。`,
+初次體驗為 75 分鐘，建議預留 90 分鐘。
+身體重組共 6 堂，每堂 75 分鐘。深度單次為 150 分鐘。`,
   },
   {
     q: "要穿什麼來？",
@@ -111,7 +111,6 @@ const pricing: {
   numeral: string;
   title: string;
   unit: string;
-  price: string;
   desc: string;
   fitFor?: string;
   validity?: string;
@@ -120,15 +119,13 @@ const pricing: {
   {
     numeral: "I",
     title: "初次體驗",
-    unit: "120 分鐘",
-    price: "NT$ 3,500",
-    desc: "看見身體目前的狀態，體驗另一種可能。",
+    unit: "75 分鐘",
+    desc: "看見身體目前的狀態，體驗另一種可能。建議預留 90 分鐘。",
   },
   {
     numeral: "II",
     title: "呼吸課程",
     unit: "3 堂",
-    price: "NT$ 10,000",
     desc: "開始學習看見自己的身體，建立日常呼吸與觀察習慣。",
     fitFor: "開始想認識自己的人 · 建立呼吸與身體覺察的人",
     recommend: true,
@@ -136,8 +133,7 @@ const pricing: {
   {
     numeral: "III",
     title: "身體重組",
-    unit: "6 堂",
-    price: "NT$ 18,000",
+    unit: "6 堂，每堂 75 分鐘",
     desc: "給身體一段時間，慢慢建立新的反應方式。",
     fitFor: "想深入整理長期狀態的人 · 想慢慢重新認識身體如何運作的人",
     recommend: true,
@@ -145,8 +141,7 @@ const pricing: {
   {
     numeral: "IV",
     title: "深度單次",
-    unit: "90 分鐘",
-    price: "NT$ 8,000",
+    unit: "150 分鐘",
     desc: "適合有明確議題想深入探索的人。",
   },
 ];

@@ -16,14 +16,6 @@ export function Footer() {
             訂閱
           </Link>
           <a
-            href="https://instagram.com/arxi.system"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="no-underline hover:opacity-60 transition-opacity"
-          >
-            Instagram　@arxi.system
-          </a>
-          <a
             href="mailto:arxi.system@gmail.com"
             className="no-underline hover:opacity-60 transition-opacity"
           >
